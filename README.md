@@ -1,5 +1,7 @@
 # exiffence
 
+[![CI](https://github.com/davidpluharik-wq/exiffence/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/davidpluharik-wq/exiffence/actions/workflows/ci.yml)
+
 Inspect and strip EXIF, GPS, XMP, IPTC, comments and PNG metadata offline, without
 re-encoding the image.
 
