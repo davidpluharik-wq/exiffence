@@ -91,10 +91,12 @@ class DemoFileTests(unittest.TestCase):
         self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
         self.assertIn("documented command blocks match real output", proc.stdout)
 
-    def test_readme_omits_ci_badge(self):
+    def test_readme_shows_ci_badge(self):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
-        self.assertNotIn("badge.svg", readme)
-        self.assertNotIn("actions/workflows/ci.yml/badge", readme)
+        self.assertIn(
+            "https://github.com/davidpluharik-wq/exiffence/actions/workflows/ci.yml/badge.svg",
+            readme,
+        )
 
     def test_readme_is_shipped_as_project_readme(self):
         pyproject = (ROOT / "pyproject.toml").read_text(encoding="utf-8")
